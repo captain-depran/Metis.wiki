@@ -12,16 +12,16 @@ The first 3 variable tags are fairly self explanitory:
 
 `PARENT` - The _name_ of the body that this body orbits. Theoretically, it can be a body defined before or after the present body but common sense convention suggests defining the bodies in the hierachical order in which they exist.
 
-`MASS` - Mass of the defined body
+`MASS` - Mass of the defined body (in Kg)
 
-`RADIUS` - Radius of the object, assuming a sphere. Used purely for collision detection (not currently implemented)
+`RADIUS` - Radius of the object, assuming a sphere. Used purely for collision detection (not currently implemented) (In Meters)
 
 
 ## Orbital Elements
 Keplerian elements are used to define the intial positions and velocities of each body in the system, to allow the simple input of data from a source such as [JPL Horizons](https://ssd.jpl.nasa.gov/horizons/app.html#/). Moreover, the system is also extremely flexible with the reference body you use to define each other body due to prescence of the per-body `Parent` tag in the config file, allowing you to define a indefinite tree of orbiting bodies which I can't currently see a limit too. If you find a limit, I'd love to hear about it.
 The elements used in Metis are as follows:
 
-`SEMI_MAJ` - Semi-Major Axis
+`SEMI_MAJ` - Semi-Major Axis (In Meters)
 
 `ECC` - Eccentricity
 
