@@ -16,7 +16,7 @@ The first 3 variable tags are fairly self explanitory:
 
 `RADIUS` - Radius of the object, assuming a sphere. Used purely for collision detection (not currently implemented) (In Meters)
 
-The rest are explaining below.
+The rest are explained below.
 
 ## Orbital Elements
 Keplerian elements are used to define the intial positions and velocities of each body in the system, to allow the simple input of data from a source such as [JPL Horizons](https://ssd.jpl.nasa.gov/horizons/app.html#/). Moreover, the system is also extremely flexible with the reference body you use to define each other body due to prescence of the per-body `Parent` tag in the config file, allowing you to define a indefinite tree of orbiting bodies which I can't currently see a limit too. If you find a limit, I'd love to hear about it.
