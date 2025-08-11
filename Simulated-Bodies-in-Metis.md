@@ -33,7 +33,7 @@ The elements used in Metis are as follows:
 
 `TRUE_ANOM` - True Anomaly (in Degrees)
 
-Currently the angular offsets are all in the fixed ecliptic frame of reference (ICRF, J2000) [1]. 
+Currently all angles are in the fixed ecliptic frame of reference (ICRF, J2000) [1]. 
 
 [1] - Petit, Gérard & Luzum, Brian. (2010). IERS conventions (2010). Tech. Rep. DTIC Document. 36. 180. 
 
