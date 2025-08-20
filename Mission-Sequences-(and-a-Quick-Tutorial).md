@@ -10,7 +10,7 @@ The intial `body` style definition can be see along the top, followed by a serie
 
 <img width="515" height="89" alt="image" src="https://github.com/user-attachments/assets/1ea9d954-2321-4170-b44f-f6a7bf6e26c7" />
 
-This simple 3 step sequence actually acomplishes something remarkable: Transfer from a stable low-earth orbit to a stable Lunar orbit! Lets building this sequence bit by bit, starting with the intial manouver.
+This simple 3 step sequence actually acomplishes something remarkable: Transfer from a stable low-earth orbit to a stable Lunar orbit! Lets build this sequence bit by bit, starting with the intial manouver.
 
 ## Getting away from Earth
 
