@@ -28,7 +28,7 @@ Now here we have the Earth as the blue dot, the Moon's path in red, and the spac
 
 (The Moon is now the blue dot)
 
-We can very visibly see a nice hyperbolic trajectory zipping past the moon and off into the vast nothingness of interplantary space. Case and point, The Metis end-sim report says that the spacecraft sees the Sun as its dominant body by the end of our simulation:
+We can very visibly see a nice hyperbolic trajectory zipping past the moon and off into the vast nothingness of interplantary space. Case and point, The Metis end-sim report says that the spacecraft sees the Sun as its dominant body by the end of our simulation:\
 <img width="669" height="245" alt="image" src="https://github.com/user-attachments/assets/98ef3760-e552-4902-981e-fccfd53b0d15" />
 
 Lets fix that.
@@ -53,13 +53,13 @@ As you can see, our close approach was triggered 13 seconds after our departure 
 
 What is happening here is the spacecraft is clearly performing the 'Moon Capture' manouver when it is in Earth orbit, meaning one can deduce that the spacecraft is detecting it's close approach to _Earth_. This is simply because the `CLA` tag works by detecting the closest point to whatever the current gravitationally dominant body is at that moment, and that is still the Earth. There are a couple of different ways to solve this, however for this tutorial we will take the simple but reliable approach.\
 As we saw in the previous section, if we don't touch the spacecraft after it does the first manouver, we swing close enough to the Moon that the trajectory clearly curves. This is enough to deduce that at somepoint, the Moon becomes gravitationally dominant, and this is something we can detect.\
-To do this, we want to wait until the Moon becomes dominant, and this will require a `COAST` event, with the `BDYSWP` trigger:\
+To do this, we want to wait until the Moon becomes dominant, and this will require a `COAST` event, with the `BDYSWP` trigger:
 
 `COAST:MOON ENCOUNTER:BDYSWP`
 > Coast until the gravitationally dominant body changes.
 
 Now this may seem fairly primative, given we could miss the moon entirely and the sun becomes dominant, however for our scenario we have already validated the state the spacecraft will be after certain stages, and as such can act on this information. When creating a sequence, I highly advise running Metis for every event you add, until you have your final state, as it makes debugging significantly simpler.\
-Lets add in this `COAST` and remove the capture burn for now, to see when it triggers:\
+Lets add in this `COAST` and remove the capture burn for now, to see when it triggers:
 
 <img width="704" height="81" alt="image" src="https://github.com/user-attachments/assets/d8b4c36c-cf5f-4e6f-9cec-983591302012" />\
 The Moon becomes the dominant body quite quickly, but not so quickly that it is concerning. We are now ready to move on to the third and final stage.
