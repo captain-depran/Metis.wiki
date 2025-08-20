@@ -2,7 +2,7 @@
 Metis executes events in a conventional top-down fashion, with all events parsed and loaded at simulation intialisation. Any unknown or unrecognised tags will cause that line to be skipped (in theory) and the simulation will just ignore it. Furthermore, if an event fails to trigger (i.e. it's trigger conditions are not met) all subsequent events _will not_ be checked or executed. This is important to note when troubleshooting a mission profile, and Metis will always print a report of all _executed_ events, so it is advised you check the list of executed events against the list of events passed in the `spacecraft.cfg` file.
 
 # Adding Events to a Sequence - Lunar transfer Walkthrough
-In the what ever file you define your spacecraft (we shall call this `spacecraft.cfg`), after you have defined the intial parameters (see [Defining Bodies](https://github.com/captain-depran/Metis/wiki/Simulated-Bodies-in-Metis#defining-a-body)), you can start adding events on a one-per-line basis. The events 'block' does not need any sort of opening or closing tag, and you can jump straight in. Here is an example:
+In whatever file you define your spacecraft (we shall call this `spacecraft.cfg`), after you have defined the intial parameters (see [Defining Bodies](https://github.com/captain-depran/Metis/wiki/Simulated-Bodies-in-Metis#defining-a-body)), you can start adding events on a one-per-line basis. The events 'block' does not need any sort of opening or closing tag, and you can jump straight in. Here is an example:
 
 <img width="952" height="455" alt="image" src="https://github.com/user-attachments/assets/aa4588f2-9d03-4bbb-ab9e-d69b59a1d779" />
 
