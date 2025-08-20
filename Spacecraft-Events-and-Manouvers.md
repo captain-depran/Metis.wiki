@@ -105,6 +105,3 @@ PARAMETERS:
 Triggers when the relative phase angle between the spacecraft and the target body, around the central body, is equal to X degrees. This value is signed, with negative meaning craft is ahead of the target, and positive meaning craft is behind the target. The names of the bodies must match the names of the bodies in the `bodies.cfg` file passed to the simulation, and be wary of values close to 180/-180 degrees.\
 EXAMPLE: `:PHASE:MOON:90:EARTH` -> Trigger when the moon is 90 degrees ahead of the spacecraft, measured around the Earth.
 
-## Editing and Adding Events
-In the what ever file you define your spacecraft (we shall call this `spacecraft.cfg`), after you have defined the intial parameters (see [Defining Bodies](https://github.com/captain-depran/Metis/wiki/Simulated-Bodies-in-Metis#defining-a-body)), you can start adding events on a one-per-line basis. The events 'block' does not need any sort of opening or closing tag, and you can jump straight in. Here is an example:
-<img width="952" height="455" alt="image" src="https://github.com/user-attachments/assets/aa4588f2-9d03-4bbb-ab9e-d69b59a1d779" />
