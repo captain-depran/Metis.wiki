@@ -80,7 +80,7 @@ While the Moon is not to scale, we can see a fairly sensible orbit has been achi
 <img width="1046" height="474" alt="image" src="https://github.com/user-attachments/assets/dec4d046-f95f-44d2-8861-1eeca12b23c6" />\
 The path taken will look quite strange as in reality orbits are not perfect ellipses, especially when multiple bodies are involved. We can see the intial outbound trajectory from earlier has now been modified; shortly after the rapid directional change towards the moon, there is a second _sharper_ change. This is the moment the spacecraft executes the second manouver to enter orbit around the Moon, resulting in this strange bouncing path (when viewed from the Earth) as the spacecraft loops back and forth on it's new orbit.
 
-### To Conclude
+# To Conclude
 The above tutorial and walkthough was meant to serve as an intial introduction to Metis and the command structure, and I highly encourage you to play around with different trigger and event combinations. There are more than one way to do most things, with some being computationally faster and others being logically simpler, so find what works for you and your problem. 
 
 When updating Metis, I will always try to keep it such that any changes to triggers or events do not break your spacecraft files or mission plans, but I cannot promise this will always be the case (especially before v1.0.0). If any update is going to majorly change a tag, trigger or format, I will post advanced notice and attempt to provide backwards compatability where possible.
