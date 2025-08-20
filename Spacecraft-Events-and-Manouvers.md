@@ -44,20 +44,42 @@ Example: `COAST:DRIFT A:TIME:600` -> Coast event 'Drift A', wait 600 seconds aft
 This section will detail all the different trigger types coded into Metis currently, and the bonus parameters they require.
 
 ### `TIME`
-> PARAMETERS:
+_Time Since_
 
-> X Seconds since event
+PARAMETERS:
 
-Trigger event X seconds after the last event got triggered
+> X Seconds
 
+Trigger event X seconds after the last event\
 EXAMPLE: `:TIME:500` -> 500 second timer trigger
 
 ### `ANOM`
-> PARAMETERS:
+_True Anomaly_
+
+PARAMETERS:
 
 > X degrees
 
-Trigger event when the true anomaly (angle past periapsis) is equal to X degrees
-
+Trigger event when the true anomaly (angle past periapsis) is equal to X degrees\
 EXAMPLE: `:ANOM:180` -> Trigger when true anomaly is 180 degrees (aka at Apoapsis)
+
+### `CLA`
+_Close Approach_
+
+PARAMETERS:
+
+> X meters
+
+When a spacecraft is within X distance of its gravitationally dominant body, trigger when the spacecraft passes the next local close approach (or the moment the craft's distance begins to increase)\
+EXAMPLE: `:CLA:1e7` -> Trigger at moment of close approach, if close approach is under 10,000,000m from the center of the dominant body.
+
+### `TNBK`
+_Turn Back_
+
+PARAMETERS:
+
+>None
+
+Triggers at the moment a spacecraft stops travelling away from the dominant body, and starts travelling back towards it (i.e. local apoapsis).\
+EXAMPLE: `TNBK` -> Trigger at the next turnback/ local distance maxima
 
