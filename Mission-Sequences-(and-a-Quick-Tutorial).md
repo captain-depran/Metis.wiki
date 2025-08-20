@@ -22,13 +22,13 @@ Lets plot our trajectory:
 
 <img width="1032" height="292" alt="image" src="https://github.com/user-attachments/assets/e267f19e-30b6-4512-bd09-9f4b198dfe93" />
 
-Now here we have the Earth as the blue dot, the Moon's path in red, and the spacecraft's path in a asethetic turquoise. What we can also see is our spacecraft approaches the Moon's orbit, clearly gets pulled by it, before departing off into the void of a heliocentric orbit. Lets look closely at what happens when we swing by the Moon by changing our `CORE BODY` ID parameter in the `SIM_CONFIG.cfg` file to the Moon's, to place it at the middle of our plot.
+Now here we have the Earth as the blue dot, the Moon's path in red, and the spacecraft's path in an asethetic turquoise. What we can also see is our spacecraft approaches the Moon's orbit, clearly gets pulled by it, before departing off into the void of a heliocentric orbit. Lets look closely at what happens when we swing by the Moon by changing our `CORE BODY` ID parameter in the `SIM_CONFIG.cfg` file to the Moon's, to place it at the middle of our plot.
 
 <img width="666" height="373" alt="image" src="https://github.com/user-attachments/assets/10500cc7-2dfd-4ab1-af87-f6d37d411b83" />
 
 (The Moon is now the blue dot)
 
-We can very visibly see a nice hyperbolic trajectory zipping past the moon and off into the vast nothingness of interplantary space. Case and point, The Metis end-sim report says that the spacecraft sees the Sun as its dominant body by the end of our simulation:\
+We can very visibly see a nice hyperbolic trajectory zipping past the moon and off into the vast nothingness of interplantary space. Case and point, the Metis end-sim report says that the spacecraft sees the Sun as its dominant body by the end of our simulation:\
 <img width="669" height="245" alt="image" src="https://github.com/user-attachments/assets/98ef3760-e552-4902-981e-fccfd53b0d15" />
 
 Lets fix that.
