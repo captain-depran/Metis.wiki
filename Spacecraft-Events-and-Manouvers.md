@@ -81,5 +81,27 @@ PARAMETERS:
 >None
 
 Triggers at the moment a spacecraft stops travelling away from the dominant body, and starts travelling back towards it (i.e. local apoapsis).\
-EXAMPLE: `TNBK` -> Trigger at the next turnback/ local distance maxima
+EXAMPLE: `:TNBK` -> Trigger at the next turnback/ local distance maxima
+
+### `BDYSWP`
+_Body Swap_
+
+PARAMETERS:
+
+>None
+
+Triggers when the gravitationally dominant body changes from the step before. This piggybacks of an exisiting function in which the body responsible for the largest gravitational acceleration felt by the spacecraft has its index saved for kepleraian orbital calculations. By simply checking if that index changes during an iteration step, we are able to detect if the spacecraft has crossed the boundary of a 'sphere of influence'.\
+NOTE: Largely untested around lagrange points, particularly L1 and L2, so there may be some interesting behaviour at these points in a system
+
+### `PHASE`
+_Phase Angle_
+
+PARAMETERS:
+
+> - Target Body Name String
+> - X Degrees
+> - Central Body Name String
+
+Triggers when the relative phase angle between the spacecraft and the target body, around the central body, is equal to X degrees. This value is signed, with negative meaning craft is ahead of the target, and positive meaning craft is behind the target. The names of the bodies must match the names of the bodies in the `bodies.cfg` file passed to the simulation, and be wary of values close to 180/-180 degrees.\
+EXAMPLE: `:PHASE:MOON:90:EARTH` -> Trigger when the moon is 90 degrees ahead of the spacecraft, measured around the Earth.
 
